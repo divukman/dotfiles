@@ -1,27 +1,28 @@
 {
   "position": "top",
    "modules-left": [
-        "hyprland/workspaces",
+        "network",
+        "cpu",
+        "memory",
+        "temperature",
         "sway/mode",
         "sway/scratchpad",
         "custom/media"
     ],
    "modules-center": [
+        "hyprland/workspaces",
         "sway/window"
     ],
    "modules-right": [
-        "network",
-        "pulseaudio",
-        "cpu",
-        "memory",
-        "temperature",
-        "battery",
         "clock",
+        "pulseaudio",
+        "battery",
         "tray"
     ],
   "clock": {
-    "format": "<span foreground='#f5c2e7'>   </span>{:%a %d %H:%M}",
-    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+    "format": "<span foreground='#ffffff'>{:%A %d/%m/%Y %H:%M}</span>",
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><big>{calendar}</big></tt>",
+     "on-click": "korganizer"
   },
   "battery": {
     "states": {

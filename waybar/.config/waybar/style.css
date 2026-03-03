@@ -33,25 +33,41 @@ button:hover {
     color: @mauve;
     border-top: 2px solid @mauve;
 }
-
 #workspaces button {
-    padding: 0 4px;
+    padding: 0 6px;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+    color: #ffffff;
+    background-color: rgba(0,0,0,0);
+    border-top: 2px solid transparent;
 }
 
-#workspaces button.focused {
-    background-color: rgba(0, 0, 0, 0.3);
-    color: @rosewater;
-    border-top: 2px solid @rosewater;
+#workspaces button label {
+    font-size: 22px;
 }
 
+/* Current workspace */
 #workspaces button.active {
-    background-color: rgba(0, 0, 0, 0.3);
-    color: @mauve;
-    border-top: 2px solid @mauve;
+    background-color: #ffffff;
+    color: #000000;
+    border-top: 2px solid #000000;
+    font-weight: 700;
 }
 
+#workspaces button.active label {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Hover effect for non-active workspaces */
+#workspaces button.hovered {
+    background-color: rgba(255,255,255,0.1);
+}
+
+/* Urgent workspace */
 #workspaces button.urgent {
     background-color: #eb4d4b;
+    color: #ffffff;
 }
 
 #pulseaudio,
@@ -76,13 +92,13 @@ button:hover {
 }
 
 #clock {
-    color: @maroon;
-    border-bottom: 2px solid @maroon;
+    color: @white;
+    border-bottom: 2px solid @white;
 }
 
 #clock.date {
-    color: @mauve;
-    border-bottom: 2px solid @mauve;
+    color: @white;
+    border-bottom: 2px solid @white;
 }
 
 #pulseaudio {
@@ -91,8 +107,8 @@ button:hover {
 }
 
 #network {
-    color: @yellow;
-    border-bottom: 2px solid @yellow;
+    color: @white;
+    border-bottom: 2px solid @white;
 }
 
 #idle_inhibitor {

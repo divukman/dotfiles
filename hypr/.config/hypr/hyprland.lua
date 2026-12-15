@@ -17,13 +17,13 @@
 -- Laptop automatic
 --hl.monitor({ output = "eDP-1", mode = "preferred", position = "0x0", scale = "auto" })
 -- Laptop on the left, vertically centred next to the Dell (1920x1200 logical at scale 1.5)
-hl.monitor({ output = "eDP-1", mode = "2880x1800@120", position = "0x120", scale = 1.5 })
+hl.monitor({ output = "eDP-1", mode = "2880x1800@120", position = "0x264", scale = 1.5 })
 
 -- Dell setup
 --hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "-1200x-2160", scale = 1 })
 --hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "-1200x-1440", scale = 1.5 })
--- Dell to the right of the laptop (2560x1440 logical at scale 1.5)
-hl.monitor({ output = "HDMI-A-1", mode = "3840x2160@60", position = "1920x0", scale = 1.5 })
+-- Dell to the right of the laptop (3072x1728 logical at scale 1.25)
+hl.monitor({ output = "HDMI-A-1", mode = "3840x2160@60", position = "1920x0", scale = 1.25 })
 --hl.monitor({ output = "DP-6",     mode = "preferred", position = "-1200x-2160", scale = "auto" })
 --hl.monitor({ output = "DP-8",     mode = "preferred", position = "2160x-2160",  scale = "auto" })
 

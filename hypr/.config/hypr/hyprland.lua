@@ -20,21 +20,18 @@
 hl.monitor({ output = "eDP-1", mode = "2880x1800@120", position = "0x264", scale = 1.5 })
 
 -- Dell setup
---hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "-1200x-2160", scale = 1 })
---hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "-1200x-1440", scale = 1.5 })
 -- Dell to the right of the laptop (3072x1728 logical at scale 1.25)
-hl.monitor({ output = "HDMI-A-1", mode = "3840x2160@60", position = "1920x0", scale = 1.25 })
---hl.monitor({ output = "DP-6",     mode = "preferred", position = "-1200x-2160", scale = "auto" })
---hl.monitor({ output = "DP-8",     mode = "preferred", position = "2160x-2160",  scale = "auto" })
+-- hl.monitor({ output = "HDMI-A-1", mode = "3840x2160@60", position = "1920x0", scale = 1.25 })
 
 -- IIYAMA setup
 --hl.monitor({ output = "DP-8", mode = "preferred", position = "1440x-540", scale = 1 })
 --hl.monitor({ output = "DP-7", mode = "preferred", position = "4000x-540", scale = 1 })
-hl.monitor({ output = "DP-8", mode = "preferred", position = "1440x-540", scale = "auto" })
-hl.monitor({ output = "DP-7", mode = "preferred", position = "4000x-540", scale = "auto" })
+-- hl.monitor({ output = "DP-8", mode = "preferred", position = "1440x-540", scale = "auto" })
+-- hl.monitor({ output = "DP-7", mode = "preferred", position = "4000x-540", scale = "auto" })
 
--- Cerovac
---hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "1440x-400", scale = "auto" })
+-- Cerovac: 3440x1440 ultrawide right of the laptop (laptop is 1920 wide logical),
+-- vertically centred on it: 264 - (1440 - 1200) / 2 = 144
+hl.monitor({ output = "HDMI-A-1", mode = "preferred", position = "1920x144", scale = 1 })
 
 
 ---------------------
